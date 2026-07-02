@@ -3,6 +3,10 @@
 #include <time.h>
 
 int main(){
+    char name[50];
+    printf("Who are you?\n> ");
+    scanf("%s", name);
+    printf("Hello, %s!\n", name);
     srand(time(NULL));
     char *results[3];
     int heads = 0, tails = 0;
